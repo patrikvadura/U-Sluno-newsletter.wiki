@@ -2,7 +2,7 @@
 
 ## Filled
 
-`<table width="150">
+<table width="150">
   <tr>
     <th class="{{ page.primaryBg }} hover:{{ page.secondaryBg }} rounded"
         style="mso-padding-alt: 12px 48px;">
@@ -12,7 +12,7 @@
       </a>
     </th>
   </tr>
-</table>`
+</table>
 
 
 ***
